@@ -20,3 +20,8 @@
 - Can like or dislike an audio clip.
 - Link to the backend database to keep count of likes and dislikes. 
 - Each user is limited to leaving 1 like or dislike on an audio clip. 
+
+
+![glizzy-glizzy-gobbling](https://github.com/user-attachments/assets/ea3dfbfb-006b-4636-a7b4-b6dcf48d5f0e)
+
+
