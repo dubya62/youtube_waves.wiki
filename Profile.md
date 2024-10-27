@@ -1,3 +1,5 @@
 # The Profile Page
 - The profile page shows special information about you.
-- It also allows you to change your profile settings.
+
+# Settings Page
+- The settings page allows a user to change their username and password.
