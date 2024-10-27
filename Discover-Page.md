@@ -18,7 +18,7 @@
 - Users can upload their own audios to YouTube Waves with using the upload feature that is triggered upon clicking the button on the bottom right corner of the Discover Page.
 - To upload, a signed-in user must submit a photo for the audio's thumbnail, the audio itself, a name for the audio, and at least one tag to be associated with the audio in the following form: #tag
 
-# The Search Page
+## Searching
 - When searching for audios at the top of the "Discover" page, users will be directed to the "Search" page, which shows resulting audios based on the search query. Resulting audios are based on tags created during audios' upload process.
 
 
