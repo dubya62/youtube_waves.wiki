@@ -15,3 +15,8 @@
 - User can express their thoughts and feelings in the rant section. 
 - Can reply to a specific comment in the comment section. 
 - Can use the search bar to look for a specific comment. 
+
+# Like or dislike 
+- Can like or dislike an audio clip.
+- Link to the backend database to keep count of likes and dislikes. 
+- Each user is limited to leaving 1 like or dislike on an audio clip. 
