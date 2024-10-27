@@ -21,6 +21,18 @@
 # The Search Page
 - When searching for audios at the top of the "Discover" page, users will be directed to the "Search" page, which shows resulting audios based on the search query. Resulting audios are based on tags created during audios' upload process.
 
-![glizzy-glizzy-gobbling](https://github.com/user-attachments/assets/ea3dfbfb-006b-4636-a7b4-b6dcf48d5f0e)
+## Commenting/Ranting
+- User can express their thoughts and feelings in the rant section. 
+- Can reply to a specific comment in the comment section. 
+- Can use the search bar to look for a specific comment. 
+
+## Like or dislike 
+- Can like or dislike an audio clip.
+- Link to the backend database to keep count of likes and dislikes. 
+- Each user is limited to leaving 1 like or dislike on an audio clip. 
+
+
+# ![glizzy-glizzy-gobbling](https://github.com/user-attachments/assets/ea3dfbfb-006b-4636-a7b4-b6dcf48d5f0e)
+##![glizzy-glizzy-gobbling](https://github.com/user-attachments/assets/8e77c47b-7aa6-46df-9ccd-3ced19d4f0c0)
 
 
